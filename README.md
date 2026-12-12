@@ -4,8 +4,6 @@
 - Interested in **Biostatistics, R&D Data Analytics, Biomedical Signal/Image Processing, and Geospatial Analytics**
 - Building reproducible ML pipelines, diagnostic signal/image tools, and spatial routing applications
 
----
-
 ## Tech Stack
 
 - **Languages:** Python, R, Java, C++, SQL (MySQL, SQL Server)
@@ -14,8 +12,6 @@
 - **NLP:** FastText, TF-IDF
 - **Geospatial Analytics:** QGIS, Google Earth Engine, GeoPandas, NetworkX, Folium
 - **BI, Dashboards & Tools:** Streamlit, Tkinter, Matplotlib, Seaborn, Excel, Git, GitHub
-
----
 
 ## Featured Projects
 
