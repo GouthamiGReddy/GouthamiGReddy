@@ -8,7 +8,7 @@
 
 ### Tech Stack
 
-- **Languages:** Python, R, SQL (MySQL, SQL Server)
+- **Languages:** Python, R, Java, C++, SQL (MySQL)
 - **Data Science & ML:** Pandas, NumPy, SciPy, Scikit-Learn, PyTorch, Keras
 - **Computer Vision & Signal Processing:** OpenCV (CIELAB/Otsu Segmentation, PCA, Morphological Filtering), STFT Spectral Subtraction, Wiener Filtering, 1D-DCAE
 - **NLP:** FastText, TF-IDF
